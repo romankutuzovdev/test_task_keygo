@@ -125,20 +125,4 @@ npm test
 - `internal_task_status_change_failed_total` (Counter)
   - общее число неуспешных попыток смены статуса
 
-В демо-реализации метрики сделаны так, что при наличии `prometheus_client` они включаются, иначе логика работает без метрик.
-
-### Какой алерт настроить (пример)
-
-Пример алерта для Tech Ops:
-
-- условие:
-  - если скорость роста `internal_task_create_failed_total` превышает `N` ошибок за 10 минут
-- действие:
-  - уведомить Tech Ops (email/Slack/PagerDuty)
-
-Пример (как это формулируется для PromQL):
-
-```text
-rate(internal_task_create_failed_total[10m]) > N / (10 * 60)
-```
 

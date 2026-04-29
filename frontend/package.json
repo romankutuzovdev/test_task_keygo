@@ -1,0 +1,29 @@
+{
+  "name": "internal-tasks-demo-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "test": "jest"
+  },
+  "dependencies": {
+    "next": "*",
+    "react": "*",
+    "react-dom": "*",
+    "zod": "*"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "*",
+    "@testing-library/react": "*",
+    "@testing-library/user-event": "*",
+    "@types/jest": "*",
+    "@types/react": "19.2.14",
+    "jest": "*",
+    "jest-environment-jsdom": "*",
+    "ts-jest": "*",
+    "typescript": "*"
+  }
+}
